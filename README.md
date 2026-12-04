@@ -12,7 +12,7 @@
 ---
 
 ### 🚀 About me
-- 🔭 Currently working on **Job Finder**
+- 🔭 Currently working on **Job Finder** and **FoogleMaps**
 - 🌱 Learning **software** and **system design**
 - 📫 Reach me at **owentan2021@gmail.com**
 
